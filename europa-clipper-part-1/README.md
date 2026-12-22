@@ -62,7 +62,7 @@ late-September prediction.
 ## Disclaimer
 
 This is a personal project. All work here is my own, done independently of my employer. It does not represent my
-employer's views, and my employer has not reviewed or endorsed it.
+employer's views.
 
 Not affiliated with or endorsed by NASA or JPL.
 
