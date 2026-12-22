@@ -1,6 +1,7 @@
 # Europa Clipper, Part 1: the MATLAB behind the video
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=ehills02/Intuitive-Aerospace-Notes-and-Models&file=europa-clipper-part-1/europa_clipper_companion.m&project=europa-clipper-part-1/matlab.toml)
+[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185616-intuitive-aerospace-notes-and-models)
 
 The video: [Could I Predict a NASA Spacecraft's Path With AI?](https://youtu.be/LOtKbGmnQcY)
 
