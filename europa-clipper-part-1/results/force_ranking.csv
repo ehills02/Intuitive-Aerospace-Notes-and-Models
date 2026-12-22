@@ -1,0 +1,13 @@
+# Distance between a run with every force and a run with one force left out, over the 87-day stretch 2025-04-28 to 2025-07-24 (km).
+# Source: propagation/results/whatif/cruise/r15_cruise_ladder.json (our runs from JPL's state, Cr 1.0938). Takes several minutes to recompute.
+force,dr_final_km,dr_max_km,dr_at_30d_km
+Mercury,49.765236,49.771959,17.541564
+Venus,601.13721,601.13721,86.354286
+Earth,433.72816,433.72816,57.865435
+Moon,5.3316371,5.3316371,0.7113018
+Mars,224.19767,224.19767,38.458306
+Jupiter,2774.9585,2774.9585,329.00027
+Saturn,174.13022,174.13022,19.388565
+Uranus,2.2234697,2.2234697,0.24584039
+Neptune,1.2211649,1.2211649,0.13469617
+SRP,761.75329,761.75329,93.890907

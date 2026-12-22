@@ -1,0 +1,5 @@
+# A 1 km nudge along the Mars B-plane axes T and R, applied 3 days before Mars: shift of the Earth flyby aim point (B-plane) 21 months later, and separation of the runs 1 and 30 days after Mars periapsis.
+# Source: propagation/results/whatif/nudge/nudge_results.json (main.rows). Takes about 6 minutes to recompute; the 1-day and 30-day separations are recomputed live in the script.
+nudge,earthBplaneShiftKm,separationAfter1dKm,separationAfter30dKm
+pos T 1,45774.74904,33.390711,983.4642975
+pos R 1,72033.43317,32.82054839,983.0248251

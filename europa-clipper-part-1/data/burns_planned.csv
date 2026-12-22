@@ -1,0 +1,6 @@
+# JPL's three planned burns between the start of the long prediction (2025-04-16) and the Earth flyby: epoch (TDB s, UTC) and velocity change (m/s, J2000 axes).
+# Each is JPL's burn file minus its -noburn twin (the same solution with that burn removed), read where the two files part (change-weighted mid time); arithmetic by the post-Mars study (propagation/whatif/postmars/pmPlannedBurn.m), from propagation/results/whatif/postmars/work/pm_all.mat.
+utc,et,dvx,dvy,dvz,burnFile,noburnFile
+2025-07-24T19:00:56.544Z,806655725.728,-0.0701532121506,0.431742962506,-0.851593108615,trj_250318-260101-dco2507142059-EGATRG1-PRELIM-OD068-v1.bsp,trj_250318-260101-dco2507142059-EGATRG1-PRELIM-OD068-v1-noburn.bsp
+2026-08-03T20:00:16.171Z,839059285.354,-0.0752905606082,-0.251134472661,-0.0846529314935,trj_260401-261230-dco2607291439-EGATRG2-FINAL-OD089-v1.bsp,trj_260401-261230-dco2607291439-EGATRG2-FINAL-OD089-v1-noburn.bsp
+2026-11-23T20:00:44.241Z,848736113.425,0.71499496194,0.273945869316,0.0999957551462,trj_260808-261231-dco2611170629-EGAAPR1-FINAL-OD097-v1.bsp,trj_260808-261231-dco2611170629-EGAAPR1-FINAL-OD097-v1-noburn.bsp

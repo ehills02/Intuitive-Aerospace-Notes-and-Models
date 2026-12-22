@@ -1,0 +1,6 @@
+# Push in JPL's predicted trajectory (OD092), median over each stretch: push = push factor; sideways = push perpendicular to the Sun line over push along it; tiltDeg = atan of sideways, degrees.
+# Source: our extraction, propagation/results/whatif/cruise/ng_summary.json (regimes, file 'OD092 predict (cruise019)'). Stretches: 2026-08-08..09-17, 2026-09-18..11-21, 2026-11-23..11-30.
+regime,push,sideways,tiltDeg
+before the turn,1.11580914106,0.00269974142568,0.154683488751
+wings turned,0.38720433311,0.129592941782,7.38397582412
+after turning back,1.12117941782,0.00550843963993,0.315611236559

@@ -1,0 +1,12 @@
+name = "Europa Clipper Part 1 companion"
+
+[folders]
+path = [
+    "src",
+    "plots",
+    "data",
+    "results",
+]
+
+[project]
+summary = "The MATLAB behind the IntuitiveAero video on predicting Europa Clipper's Earth flyby. Rerunning needs MATLAB R2026b or later; the flights need the Aerospace Toolbox."

@@ -1,0 +1,6 @@
+# Push factor fitted to JPL's tracked days (OD094) before and after 18 September 2026.
+# Source: propagation/results/whatif/sunlight/refits.json (arcPreOnly, arcPostOnly, arcFull); UTC.
+arc,startUtc,endUtc,Cr
+before the turn,2026-09-09 16:14:56,2026-09-18 07:01:59,1.12248118
+after the turn,2026-09-18 07:42:00,2026-09-30 23:50:00,0.3853377186
+one fit across the turn,2026-09-09 16:14:56,2026-09-30 23:50:00,0.9188257586

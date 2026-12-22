@@ -1,0 +1,49 @@
+# Constants and where they come from.
+# kind: SOURCED = a published value; DERIVED = arithmetic on others; MEASURED = computed from JPL's trajectory by the study; OURS = our choice.
+name,value,unit,kind,source
+gmSun,132712440042,km^3/s^2,SOURCED,JPL Horizons Sun object page (data/raw/bodies/horizons_10_objdata.txt)
+gmEarth,398600.435436,km^3/s^2,SOURCED,JPL Horizons Earth object page
+gmMars,42828.375662,km^3/s^2,SOURCED,JPL Horizons Mars object page
+gmJupiter,126686531.9,km^3/s^2,SOURCED,JPL Horizons Jupiter object page
+gmGanymede,9887.8328,km^3/s^2,SOURCED,JPL Horizons Ganymede object page
+radiusEarth,6371.01,km,SOURCED,"JPL Horizons Earth object page, mean radius"
+radiusMars,3389.92,km,SOURCED,"JPL Horizons Mars object page, mean radius"
+radiusEuropa,1560.8,km,SOURCED,"NAIF pck00011, mean of the three radii (data/flybys.json radius_km)"
+soiMars,627173.26384,km,DERIVED,"Laplace sphere of influence d (GM/GMsun)^(2/5), d = Mars's Sun distance at closest approach"
+soiEarth,911477.999718,km,DERIVED,same for Earth
+au,149597870.7,km,SOURCED,IAU 2012 Resolution B2
+orbitRadiusEarthAU,1.00000385793,AU,MEASURED,"time-mean osculating semi-major axis of the Earth-Moon barycentre 2024-2034, DE440s (propagation/whatif/assists)"
+orbitRadiusJupiterAU,5.20773121072,AU,MEASURED,same for the Jupiter barycentre; our assumption that both orbits are circles at these radii
+launchC3,40.65,km^2/s^2,SOURCED,"Cangahuala et al., J. Space Operations and Communicator (2026), Fig. 3: TIP 14-OCT-2024 17:26:48 UTC, C3 40.65"
+earthOceanKm3,1338000000,km^3,SOURCED,"USGS Water Science School, How much water is there on Earth"
+europaWaterRatio,2,1,SOURCED,"NASA Science, Why Europa: about twice as much water as all of Earth's oceans combined"
+cellAreaM2,102,m^2,SOURCED,"JPL press kit, Spacecraft: arrays provide about 1,100 square feet (102 square meters) for generating power"
+wingLengthM,14.2,m,SOURCED,"NASA Science, Meet Europa Clipper: each wing about 14.2 m long"
+wingHeightM,4.1,m,SOURCED,same sentence: and 4.1 m high
+busFaceLengthM,4.7,m,SOURCED,JPL Horizons -159 page: main body (bus) 3 x 4.7 x 4 m. That the Sun sees the 4.7 x 4 face is our choice (propagation/ecParams)
+busFaceWidthM,4,m,SOURCED,same line of the Horizons page
+pushReferenceAreaM2,135.24,m^2,DERIVED,both wings' outline plus the bus face: the flat model the push factor is measured against
+massKg,5991,kg,DERIVED,"a sum: JPL Horizons -159 page, dry mass 3241 kg plus propellant 2750 kg"
+cellMirror,0.04,1,OURS,"share of sunlight the solar cells reflect like a mirror: our assumption, not a published value (typical optics)"
+cellScatter,0.04,1,OURS,"share of sunlight the solar cells scatter in all directions: our assumption, not a published value"
+earthVinfDesign,11.56,km/s,SOURCED,"Cangahuala et al., J. Space Operations and Communicator (2026), Fig. 3: EGA 03-DEC-2026 20:15:20 ET, Vinf 11.56 (JPL design value)"
+joiDesignMs,902.2,m/s,SOURCED,"Cangahuala et al. (2026), Fig. 3: JOI dV 11-APR-2030 05:26:47 ET, 902.2 m/s (JPL design value)"
+europaFlybys,49,1,SOURCED,JPL Horizons -159 page: 'conduct 49 flybys of Europa'
+seamKm,48.445673773,km,MEASURED,"position difference between JPL's first two navigation solutions at their hand-over, 18 Oct 2024 (propagation/results/whatif/cruise/single/part1_decomposition.json seams[0])"
+seamMs,0.372186250315,m/s,MEASURED,"velocity difference at the same hand-over (same file, converted from mm/s)"
+seamLinearKm,5607.25207705,km,MEASURED,"each hand-over's position and velocity jump carried to Mars in a straight line, summed (same file, seamSum.linearEndEffect_km)"
+marsTableOffsetKm,0.106074694449,km,MEASURED,"toolbox planet table (DE430) minus DE440s, Mars position (propagation/results/whatif/ephem/ephem_results.json)"
+relativity87dKm,0.653211166113,km,DERIVED,"estimate 1/2 a t^2 of the Sun's relativistic acceleration over 87 days, not propagated (r15_cruise_ladder.json relativity)"
+od099MinRadiusKm,9602.59784967,km,MEASURED,"smallest Earth-centred distance in JPL's final prediction before the flyby (navigation file of 1 Dec 2026, Horizons 1 s table data/raw/od099/earth_ca_1s.txt)"
+c3DirectLow,75.0169181683,km^2/s^2,DERIVED,"same minimum-energy formula as the 77, recomputed here (the assists README lists 74.6 and 79.9, which round the same): Earth's actual radius at launch (0.9972 AU) to Jupiter's perihelion (4.958 AU); propagation/whatif/assists/README.md, sensitivity"
+c3DirectHigh,80.2792651729,km^2/s^2,DERIVED,"same, to Jupiter's aphelion (5.458 AU); the quoted range 75 to 80 is these two rounded"
+joiBurnHours,6.1,h,SOURCED,"Cangahuala et al., Space Science Reviews (2025), section 2.4: the 6.1 hour, 900 m/s capture burn"
+ganymedeToBurnHours,12.2357817649,h,MEASURED,"from Ganymede closest approach (10 Apr 2030 17:11:12 UTC, header of ganymede_pass.csv) to the start of the capture burn in joi_track.csv (energy-change rule of the Arrival chapter)"
+otherBurnsTracked,21,1,MEASURED,velocity changes in JPL's tracked path with no JPL file confirming them: 7 larger plus 14 small impulses before 1 Oct 2026 (visuals/prototype/data/numbers.json propBurns.unconfirmedTracked + smallTracked)
+wgs84A,6378.137,km,SOURCED,"WGS84 equatorial radius (NGA.STND.0036, World Geodetic System 1984: a = 6378137 m)"
+wgs84F,0.00335281066475,1,SOURCED,WGS84 flattening (same standard: 1/f = 298.257223563)
+od100MinRadiusKm,9602.68338871,km,MEASURED,"smallest Earth-centred distance in JPL's first navigation solution fitted to tracking after the flyby (posted 9 Dec 2026, a forward prediction, not the reconstruction): propagation/results/whatif/od100/od100_check.json OD100.alt_km + 6371.01"
+oceanDepthMinKm,60,km,SOURCED,"NASA Science (notes/why_clipper_matters_sources.md, SN-UP): 'it is thought to be 40 to 100 miles (60 to 150 kilometers) deep'"
+oceanDepthMaxKm,150,km,SOURCED,same sentence
+spanM,30.5,m,SOURCED,"NASA Science, Europa Clipper overview: 'the spacecraft spans more than 100 feet (30.5 meters)'"
+courtLengthM,28,m,SOURCED,"FIBA Official Basketball Rules 2026, Art. 2.1: court 28 m by 15 m"
