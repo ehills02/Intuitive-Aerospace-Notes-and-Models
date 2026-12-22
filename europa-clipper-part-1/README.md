@@ -1,5 +1,7 @@
 # Europa Clipper, Part 1: the MATLAB behind the video
 
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=ehills02/Intuitive-Aerospace-Notes-and-Models&file=europa-clipper-part-1/europa_clipper_companion.m&project=europa-clipper-part-1/matlab.toml)
+
 The video: coming soon.
 
 Every number in the video, with where it comes from and which values are my own choices: [NOTES.md](NOTES.md).
@@ -8,6 +10,9 @@ Every number in the video, with where it comes from and which values are my own 
 It puts `src`, `plots`, `data` and `results` on the path. Then open `europa_clipper_companion.m`. Rerunning needs
 MATLAB R2026b or later. On an older release, run `addpath src plots data results` in this folder instead of opening
 the project.
+
+**In MATLAB Online:** the button above copies the repo to your MATLAB Drive and opens the project and the script. If a
+function isn't found, the project didn't open: double-click `matlab.toml` in `europa-clipper-part-1`.
 
 Every figure is already drawn in the Live Script, so you can read it without running anything. Press **Run** to
 redraw them; the whole script runs in about half a minute.

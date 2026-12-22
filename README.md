@@ -1,11 +1,36 @@
 # Intuitive Aerospace: notes and models
 
-The notes, sources and MATLAB behind the Intuitive Aerospace videos. Each video has its own folder, which runs on its own.
+The working behind the Intuitive Aerospace videos: the MATLAB that computes the numbers, and notes on where each number
+comes from. Every video has its own folder, and each folder runs on its own.
 
-| Video | Folder | Notes and sources |
-|---|---|---|
-| Europa Clipper, Part 1: could I predict its path from public data? (coming soon) | [europa-clipper-part-1](europa-clipper-part-1) | [NOTES.md](europa-clipper-part-1/NOTES.md) |
+## Videos
 
-To run one, download the repo (Code > Download ZIP) and follow the README in the video's folder.
+### Europa Clipper, Part 1: could I predict its path from public data?
 
-The code is under the MIT License. Data and imagery belong to the sources credited in each folder.
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=ehills02/Intuitive-Aerospace-Notes-and-Models&file=europa-clipper-part-1/europa_clipper_companion.m&project=europa-clipper-part-1/matlab.toml)
+
+On 3 December 2026, NASA's Europa Clipper flew past Earth on its way to Jupiter. Working with AI and only public data,
+I built a model in MATLAB to predict that pass.
+
+- **Video:** coming soon
+- **Code:** [europa-clipper-part-1](europa-clipper-part-1), a Live Script with one section per chapter of the video
+- **Notes and sources:** [NOTES.md](europa-clipper-part-1/NOTES.md), every number with its source, and which values are
+  my own choices
+- **To rerun it:** MATLAB R2026b or later; the chapters that fly Clipper also need the Aerospace Toolbox
+
+## How to use a folder
+
+- **Just reading:** open the folder's `NOTES.md` here on GitHub. The figures are saved inside the Live Script, so you
+  can see them in MATLAB without running anything.
+- **In your browser:** press the video's **Open in MATLAB Online** button. You need a MathWorks account.
+- **On your computer:** choose **Code > Download ZIP** above, or clone the repo. In MATLAB, open the project first
+  (double-click `matlab.toml` in the video's folder), then open the Live Script.
+
+## Questions and corrections
+
+If you work in the field and see where a model falls short, please open an issue or comment on the video.
+
+## License and credits
+
+The code is under the [MIT License](LICENSE). Data and imagery belong to the sources credited in each folder's README.
+Not affiliated with or endorsed by NASA or JPL.
