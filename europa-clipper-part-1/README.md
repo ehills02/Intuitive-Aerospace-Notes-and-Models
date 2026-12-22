@@ -2,7 +2,7 @@
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=ehills02/Intuitive-Aerospace-Notes-and-Models&file=europa-clipper-part-1/europa_clipper_companion.m&project=europa-clipper-part-1/matlab.toml)
 
-The video: coming soon.
+The video: [Could I Predict a NASA Spacecraft's Path With AI?](https://youtu.be/LOtKbGmnQcY)
 
 Every number in the video, with where it comes from and which values are my own choices: [NOTES.md](NOTES.md).
 

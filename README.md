@@ -12,7 +12,7 @@ comes from. Every video has its own folder, and each folder runs on its own.
 On 3 December 2026, NASA's Europa Clipper flew past Earth on its way to Jupiter. Working with AI and only public data,
 I built a model in MATLAB to predict that pass.
 
-- **Video:** coming soon
+- **Video:** [Could I Predict a NASA Spacecraft's Path With AI?](https://youtu.be/LOtKbGmnQcY)
 - **Code:** [europa-clipper-part-1](europa-clipper-part-1), a Live Script with one section per chapter of the video
 - **Notes and sources:** [NOTES.md](europa-clipper-part-1/NOTES.md), every number with its source, and which values are
   my own choices
