@@ -33,4 +33,10 @@ If you work in the field and see where a model falls short, please open an issue
 ## License and credits
 
 The code is under the [MIT License](LICENSE). Data and imagery belong to the sources credited in each folder's README.
+
+## Disclaimer
+
+This is a personal project. All work here is my own, done independently of my employer. It does not represent my
+employer's views, and my employer has not reviewed or endorsed it.
+
 Not affiliated with or endorsed by NASA or JPL.

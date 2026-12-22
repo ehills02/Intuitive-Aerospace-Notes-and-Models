@@ -59,6 +59,11 @@ late-September prediction.
   (D. Doody, CC0); FIBA Official Basketball Rules (court size).
 - **Papers:** as cited in the Sources chapter of the script.
 
+## Disclaimer
+
+This is a personal project. All work here is my own, done independently of my employer. It does not represent my
+employer's views, and my employer has not reviewed or endorsed it.
+
 Not affiliated with or endorsed by NASA or JPL.
 
 ## License
