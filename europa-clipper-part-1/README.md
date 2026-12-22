@@ -61,8 +61,8 @@ late-September prediction.
 
 ## Disclaimer
 
-This is a personal project. All work here is my own, done independently of my employer. It does not represent my
-employer's views.
+I work at MathWorks, which makes MATLAB. This is a personal project: all work here is my own, done independently of
+MathWorks, and it does not represent MathWorks' views.
 
 Not affiliated with or endorsed by NASA or JPL.
 
